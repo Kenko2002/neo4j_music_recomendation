@@ -1,0 +1,24 @@
+2026-04-23 20:53:32.868+0000 INFO  Logging config in use: File 'C:\Users\Dolly\.Neo4jDesktop2\Data\dbmss\dbms-f02ee407-9455-4465-83ed-7543a3b97989\conf\user-logs.xml'
+2026-04-23 20:53:32.876+0000 INFO  The license agreement was accepted with environment variable NEO4J_ACCEPT_LICENSE_AGREEMENT=yes when the Software was started.
+
+
+2026-04-23 20:53:32.883+0000 INFO  Starting...
+2026-04-23 20:53:35.933+0000 INFO  ======== Neo4j 2026.04.0 ========
+2026-04-23 20:53:36.171+0000 INFO  This instance is ServerId{207d6c0c} (207d6c0c-3d9c-4276-b1de-b57a8543c30b)
+2026-04-23 20:53:37.157+0000 INFO  X-Forward header processing enabled with security controls
+2026-04-23 20:53:37.157+0000 WARN  SECURITY WARNING: X-Forward headers accepted from any source - configure allow_proxies
+2026-04-23 20:53:37.158+0000 WARN  SECURITY WARNING: X-Forward headers accept any hostname - configure allow_hosts
+2026-04-23 20:53:37.293+0000 INFO  Resolved endpoints with LIST{endpoints:'[localhost:6000]'} to '[localhost:6000]'
+2026-04-23 20:53:37.458+0000 INFO  Resolved endpoints with LIST{endpoints:'[localhost:6000]'} to '[localhost:6000]'
+2026-04-23 20:53:39.775+0000 INFO  Default database 'neo4j' is created
+2026-04-23 20:53:40.305+0000 INFO  Sending metrics to CSV file at C:\Users\Dolly\.Neo4jDesktop2\Data\dbmss\dbms-f02ee407-9455-4465-83ed-7543a3b97989\metrics
+2026-04-23 20:53:40.342+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2026-04-23 20:53:40.348+0000 INFO  Bolt enabled on localhost:7687.
+2026-04-23 20:53:40.349+0000 INFO  Bolt (Routing) enabled on localhost:7688.
+2026-04-23 20:53:41.357+0000 INFO  This server has built-in support for online monitoring through Fleet Manager. Visit https://console.neo4j.io to get started!
+2026-04-23 20:53:41.384+0000 INFO  HTTP enabled on localhost:7474.
+2026-04-23 20:53:41.385+0000 INFO  Remote interface available at http://localhost:7474/
+2026-04-23 20:53:41.388+0000 INFO  id: 052DBE800161D6A6C155D321566C9B944576B18468744FB96C1B24DBF78F63ED
+2026-04-23 20:53:41.388+0000 INFO  name: system
+2026-04-23 20:53:41.388+0000 INFO  creationDate: 2026-04-23T20:53:38.117Z
+2026-04-23 20:53:41.388+0000 INFO  Started.

@@ -1,0 +1,20 @@
+{
+  "name": "neo4j_semana2_recomendacao_musica",
+  "description": "",
+  "tags": [],
+  "metadata": {
+    "createdAt": 1776977588047,
+    "lastDatabasesRefresh": 1776977793797,
+    "databases": [
+      {
+        "databaseName": "neo4j"
+      },
+      {
+        "databaseName": "system"
+      }
+    ],
+    "lastStartedAt": 1776977608297
+  },
+  "id": "f02ee407-9455-4465-83ed-7543a3b97989",
+  "isCustomPathInstallation": false
+}
